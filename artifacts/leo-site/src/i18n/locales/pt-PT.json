@@ -4,7 +4,7 @@
     "pricing": "Preços",
     "security": "Segurança",
     "signIn": "Iniciar sessão",
-    "startTrial": "Começar teste gratuito",
+    "startTrial": "Explorar planos",
     "openMenu": "Abrir menu",
     "closeMenu": "Fechar menu"
   },
@@ -42,7 +42,7 @@
       "headline2": "o seu",
       "headline3": "Negócio.",
       "sub": "Um único sistema para restaurantes, retalho e armazéns. Inventário em tempo real, pagamentos e análises — tudo num só lugar.",
-      "cta": "Começar grátis",
+      "cta": "Explorar planos",
       "demo": "Ver demonstração",
       "scroll": "Deslize para explorar"
     },
@@ -116,7 +116,7 @@
     "pricing": {
       "eyebrow": "Preços",
       "headline": "Preços simples.",
-      "sub": "Sem custos ocultos. Cancele quando quiser.",
+      "sub": "Compare as opções de produto disponíveis.",
       "starterDesc": "Para empresas de uma localização que estão a começar com POS.",
       "proDesc": "Para empresas em crescimento que precisam de mais potência e localizações.",
       "enterpriseDesc": "Para grandes operações com necessidades específicas de integração e SLA.",
@@ -144,8 +144,8 @@
     },
     "cta": {
       "headline": "Pronto?",
-      "sub": "Comece o seu teste gratuito de 14 dias. Sem cartão de crédito. Cancele quando quiser.",
-      "button": "Começar grátis"
+      "sub": "Explore as opções de produto e planos disponíveis.",
+      "button": "Explorar planos"
     }
   },
   "pos": {
@@ -169,7 +169,7 @@
       "headline1": "Gira toda a operação.",
       "headline2": "Mantenha cada equipa sincronizada.",
       "desc": "Da sala de um restaurante ao corredor de um armazém, o Leo liga o trabalho, o stock, as pessoas e as decisões que fazem avançar o seu negócio.",
-      "trial": "Começar grátis",
+      "trial": "Explorar planos",
       "seeHow": "Explorar POS para restaurantes",
       "points": ["Criado para equipas reais", "Cresce com cada localização", "Fecho diário claro"]
     },
@@ -362,17 +362,17 @@
       "headline1": "Comece pelo sistema",
       "headline2": "de que o seu negócio precisa agora.",
       "desc": "Quer tenha um restaurante, uma loja movimentada, um armazém ou uma cadeia inteira, o Leo dá à sua equipa um único lugar para trabalhar.",
-      "button": "Começar o seu teste gratuito",
+      "button": "Explorar planos",
       "explore": "Explorar a suite",
-      "fineprint": "Sem cartão de crédito. Cancele quando quiser. Em conformidade com o RGPD."
+      "fineprint": "Consulte as opções de produto e planos disponíveis."
     }
   },
   "pricingPage": {
     "hero": {
-      "badge": "Preços transparentes",
+      "badge": "Preços",
       "headline1": "Pague pelo que usa.",
       "headline2": "Nada mais.",
-      "sub": "Todos os planos incluem teste gratuito de 14 dias. Sem cartão de crédito. Cancele quando quiser."
+      "sub": "Compare os planos e as opções de produto disponíveis."
     },
     "tiers": {
       "starterName": "Inicial",
@@ -384,8 +384,8 @@
       "proDesc": "A plataforma completa para empresas em crescimento que se movem depressa.",
       "enterpriseDesc": "Infraestrutura dedicada e SLA para operações de grande escala.",
       "mostPopular": "Mais popular",
-      "starterCta": "Começar teste gratuito",
-      "proCta": "Começar teste gratuito",
+      "starterCta": "Explorar planos",
+      "proCta": "Explorar planos",
       "enterpriseCta": "Falar com vendas",
       "starterFeatures": [
         "Até 3 terminais",
@@ -407,7 +407,7 @@
         "Localizações ilimitadas",
         "Integrações personalizadas e acesso à API",
         "Gestor de conta dedicado",
-        "Garantia de disponibilidade SLA 99,99%",
+        "Condições de serviço personalizadas",
         "Formação e implementação no local",
         "Relatórios personalizados"
       ]
@@ -563,13 +563,9 @@
     "includes": {
       "eyebrow": "Todos os planos incluem",
       "items": [
-        "Teste gratuito de 14 dias",
-        "Sem cartão de crédito",
-        "Cancele quando quiser",
-        "Transações ilimitadas",
+        "Opções de planos",
         "Atualizações automáticas",
-        "SSL e encriptação de dados",
-        "Alojamento em conformidade RGPD",
+        "Documentação do produto",
         "Guias de onboarding"
       ]
     },
@@ -577,20 +573,20 @@
       "eyebrow": "Perguntas",
       "headline": "Tudo o que precisa de saber.",
       "items": [
-        { "q": "Existe um teste gratuito?", "a": "Sim — todos os planos começam com um teste gratuito de 14 dias. Sem cartão de crédito. Pode cancelar a qualquer momento antes de o teste terminar." },
-        { "q": "Posso mudar de plano mais tarde?", "a": "Claro que sim. Atualize ou faça downgrade a qualquer momento a partir das definições da sua conta. As alterações entram em vigor de imediato." },
-        { "q": "Que métodos de pagamento aceitam?", "a": "Aceitamos todos os principais cartões de crédito e débito, bem como transferências bancárias para planos anuais. Todos os pagamentos são processados de forma segura." },
-        { "q": "O Leo suporta várias moedas?", "a": "Sim. O Leo trabalha com EUR, GBP, USD e a maioria das moedas principais. A moeda é definida por localização." },
-        { "q": "Com que hardware funciona o Leo?", "a": "O Leo funciona com qualquer tablet moderno, terminal POS, impressora de recibos e leitor de código de barras. Também vendemos pacotes de hardware certificado." },
-        { "q": "Os meus dados estão seguros?", "a": "Todos os dados são encriptados em trânsito e em repouso. Estamos em conformidade com o RGPD e alojamos em infraestrutura da UE. A certificação SOC 2 Tipo II está em curso." }
+        { "q": "Existe um teste gratuito?", "a": "Contacte a Leo Software para saber a disponibilidade atual de planos e testes." },
+        { "q": "Posso mudar de plano mais tarde?", "a": "Contacte a Leo Software para conhecer as condições aplicáveis à mudança de plano." },
+        { "q": "Que métodos de pagamento aceitam?", "a": "Contacte a Leo Software para confirmar os métodos de pagamento atualmente suportados." },
+        { "q": "O Leo suporta várias moedas?", "a": "Contacte a Leo Software para confirmar as moedas suportadas na sua operação." },
+        { "q": "Com que hardware funciona o Leo?", "a": "Contacte a Leo Software para confirmar a compatibilidade com o seu hardware." },
+        { "q": "Como são tratados os dados?", "a": "Os detalhes de privacidade e alojamento serão publicados depois de verificadas as informações operacionais relevantes." }
       ]
     },
     "cta": {
       "eyebrow": "Pronto para uma operação mais eficiente?",
       "headline1": "O seu próximo turno começa",
       "headline2": "com melhor software.",
-      "desc": "Junte-se a mais de 4.200 empresas que trocaram ferramentas fragmentadas por uma plataforma que as acompanha.",
-      "button": "Começar teste gratuito — 14 dias",
+      "desc": "Reúna vendas, inventário e operações diárias numa única plataforma.",
+      "button": "Explorar planos",
       "seeProduct": "Ver o produto"
     }
   },
@@ -599,7 +595,7 @@
     "desc": "Esqueceu-se de adicionar a página ao router?"
   },
   "common": {
-    "startFreeTrial": "Começar teste gratuito",
+    "startFreeTrial": "Explorar planos",
     "languageLabel": "Alterar idioma"
   },
   "securityPage": {

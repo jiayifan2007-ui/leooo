@@ -139,63 +139,6 @@ function Hero() {
   );
 }
 
-// ─── Stat Strip ───────────────────────────────────────────────────────────────
-
-function StatStrip() {
-  const { t } = useTranslation();
-  const { ref, visible } = useReveal();
-  const stats = [
-    { value: '4,200+', label: t('home.stats.biz') },
-    { value: '99.9%', label: t('home.stats.uptime') },
-    { value: '€2M+', label: t('home.stats.processed') },
-    { value: '3 min', label: t('home.stats.setup') },
-  ];
-
-  return (
-    <section
-      style={{ backgroundColor: '#1C1917', borderBottom: '1px solid #44403C' }}
-      className="py-20"
-    >
-      <div className="max-w-6xl mx-auto px-6">
-        <div
-          ref={ref}
-          className="grid grid-cols-2 md:grid-cols-4 gap-12"
-        >
-          {stats.map((stat, i) => (
-            <div
-              key={i}
-              className="text-center md:text-left transition-all duration-700"
-              style={{
-                opacity: visible ? 1 : 0,
-                transform: visible ? 'translateY(0)' : 'translateY(24px)',
-                transitionDelay: `${i * 100}ms`,
-              }}
-              data-testid={`text-stat-${i}`}
-            >
-              <div
-                className="font-black leading-none mb-2"
-                style={{
-                  fontSize: 'clamp(40px, 6vw, 72px)',
-                  color: '#F59E0B',
-                  letterSpacing: '-0.03em',
-                }}
-              >
-                {stat.value}
-              </div>
-              <div
-                className="text-sm font-medium tracking-wide"
-                style={{ color: '#78716C' }}
-              >
-                {stat.label}
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 // ─── Feature Showcase ─────────────────────────────────────────────────────────
 
 function FeatureShowcase() {
@@ -836,7 +779,6 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <StatStrip />
       <FeatureShowcase />
       <Industries />
       <DemoSection />

@@ -4,7 +4,7 @@
     "pricing": "Pricing",
     "security": "Security",
     "signIn": "Sign in",
-    "startTrial": "Start free trial",
+    "startTrial": "Explore plans",
     "openMenu": "Open menu",
     "closeMenu": "Close menu"
   },
@@ -116,7 +116,7 @@
     "pricing": {
       "eyebrow": "Pricing",
       "headline": "Simple pricing.",
-      "sub": "No hidden fees. Cancel anytime.",
+      "sub": "Compare the available product options.",
       "starterDesc": "For single-location businesses getting started with POS.",
       "proDesc": "For growing businesses that need more power and locations.",
       "enterpriseDesc": "For large operations with specific integration and SLA needs.",
@@ -144,8 +144,8 @@
     },
     "cta": {
       "headline": "Ready?",
-      "sub": "Start your free 14-day trial. No credit card required. Cancel anytime.",
-      "button": "Start for free"
+      "sub": "Explore the available product and plan options.",
+      "button": "Explore plans"
     }
   },
   "pos": {
@@ -169,7 +169,7 @@
       "headline1": "Run every operation.",
       "headline2": "Keep every team in sync.",
       "desc": "From a restaurant floor to a warehouse aisle, Leo connects the work, stock, people, and decisions that move your business forward.",
-      "trial": "Start for free",
+      "trial": "Explore plans",
       "seeHow": "Explore restaurant POS",
       "points": ["Built for real teams", "Grows with every location", "Clear daily close"]
     },
@@ -362,17 +362,17 @@
       "headline1": "Start with the system",
       "headline2": "your business needs now.",
       "desc": "Whether you run a single restaurant, a busy store, a warehouse, or an entire chain, Leo gives your team one place to work from.",
-      "button": "Start your free trial",
+      "button": "Explore plans",
       "explore": "Explore the suite",
-      "fineprint": "No credit card required. Cancel anytime. GDPR compliant."
+      "fineprint": "Review the available product and plan options."
     }
   },
   "pricingPage": {
     "hero": {
-      "badge": "Transparent pricing",
+      "badge": "Pricing",
       "headline1": "Pay for what you use.",
       "headline2": "Nothing more.",
-      "sub": "All plans include a 14-day free trial. No credit card required. Cancel anytime."
+      "sub": "Compare the available plans and product options."
     },
     "tiers": {
       "starterName": "Starter",
@@ -384,8 +384,8 @@
       "proDesc": "The full platform for growing businesses that move fast.",
       "enterpriseDesc": "Dedicated infrastructure and SLA for large-scale operations.",
       "mostPopular": "Most popular",
-      "starterCta": "Start free trial",
-      "proCta": "Start free trial",
+      "starterCta": "Explore plans",
+      "proCta": "Explore plans",
       "enterpriseCta": "Talk to sales",
       "starterFeatures": [
         "Up to 3 registers",
@@ -407,7 +407,7 @@
         "Unlimited locations",
         "Custom integrations and API access",
         "Dedicated account manager",
-        "SLA 99.99% uptime guarantee",
+        "Custom service arrangements",
         "On-site training and rollout",
         "Custom reporting"
       ]
@@ -563,13 +563,9 @@
     "includes": {
       "eyebrow": "All plans include",
       "items": [
-        "Free 14-day trial",
-        "No credit card required",
-        "Cancel anytime",
-        "Unlimited transactions",
+        "Plan options",
         "Automatic updates",
-        "SSL and data encryption",
-        "GDPR compliant hosting",
+        "Product documentation",
         "Onboarding guides"
       ]
     },
@@ -577,20 +573,20 @@
       "eyebrow": "Questions",
       "headline": "Everything you need to know.",
       "items": [
-        { "q": "Is there a free trial?", "a": "Yes — every plan starts with a 14-day free trial. No credit card required. You can cancel at any time before the trial ends." },
-        { "q": "Can I switch plans later?", "a": "Absolutely. Upgrade or downgrade at any time from your account settings. Changes take effect immediately." },
-        { "q": "What payment methods do you accept?", "a": "We accept all major credit and debit cards, as well as bank transfers for annual plans. All payments are processed securely." },
-        { "q": "Does Leo support multiple currencies?", "a": "Yes. Leo handles EUR, GBP, USD, and most major currencies. Currency is set per location." },
-        { "q": "What hardware does Leo work with?", "a": "Leo works with any modern tablet, POS terminal, receipt printer, and barcode scanner. We also sell certified hardware bundles." },
-        { "q": "Is my data secure?", "a": "All data is encrypted in transit and at rest. We are GDPR compliant and host on EU infrastructure. SOC 2 Type II certification is in progress." }
+        { "q": "Is there a free trial?", "a": "Contact Leo Software for current plan and trial availability." },
+        { "q": "Can I switch plans later?", "a": "Contact Leo Software for the conditions that apply to plan changes." },
+        { "q": "What payment methods do you accept?", "a": "Contact Leo Software for currently supported payment methods." },
+        { "q": "Does Leo support multiple currencies?", "a": "Contact Leo Software to confirm currency support for your operation." },
+        { "q": "What hardware does Leo work with?", "a": "Contact Leo Software to confirm compatibility with your hardware." },
+        { "q": "How is data handled?", "a": "Privacy and hosting details will be published after the relevant operational information has been verified." }
       ]
     },
     "cta": {
       "eyebrow": "Ready to run a tighter operation?",
       "headline1": "Your next shift starts",
       "headline2": "with better software.",
-      "desc": "Join 4,200+ businesses that replaced fragmented tools with one platform that actually keeps up with them.",
-      "button": "Start free trial — 14 days",
+      "desc": "Bring sales, inventory, and daily operations together in one platform.",
+      "button": "Explore plans",
       "seeProduct": "See the product"
     }
   },
@@ -599,7 +595,7 @@
     "desc": "Did you forget to add the page to the router?"
   },
   "common": {
-    "startFreeTrial": "Start free trial",
+    "startFreeTrial": "Explore plans",
     "languageLabel": "Change language"
   },
   "securityPage": {

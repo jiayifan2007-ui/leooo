@@ -48,8 +48,12 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Add SPA fallback
-        run: cp artifacts/leo-site/dist/public/index.html artifacts/leo-site/dist/public/404.html
+      - name: Add static route and SPA fallback
+        # 为安全说明页生成真实入口，并为其他客户端路由保留回退页面。
+        run: |
+          mkdir -p artifacts/leo-site/dist/public/security
+          cp artifacts/leo-site/dist/public/index.html artifacts/leo-site/dist/public/security/index.html
+          cp artifacts/leo-site/dist/public/index.html artifacts/leo-site/dist/public/404.html
 
       - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3

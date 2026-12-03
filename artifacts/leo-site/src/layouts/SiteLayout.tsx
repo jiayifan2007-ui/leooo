@@ -198,12 +198,8 @@ export default function SiteLayout({ children }: SiteLayoutProps) {
               },
               {
                 heading: t('footer.legalHeading'),
-                links: [
-                  { label: t('footer.privacyPolicy'), href: '/security#privacy' },
-                  { label: t('footer.termsOfService'), href: '/security#legal' },
-                  { label: t('footer.security'), href: '/security' },
-                  { label: t('footer.gdpr'), href: '/security#privacy' },
-                ],
+                // 在法律正文获批前，仅保留指向真实安全说明的入口。
+                links: [{ label: t('footer.security'), href: '/security' }],
               },
             ].map((col) => (
               <div key={col.heading} className="space-y-4">
@@ -238,23 +234,7 @@ export default function SiteLayout({ children }: SiteLayoutProps) {
             <p className="text-xs" style={{ color: '#44403C' }}>
               &copy; {new Date().getFullYear()} {t('footer.rights')}
             </p>
-            <div className="flex items-center gap-6">
-              {[
-                { key: t('footer.privacy'), id: 'privacy' },
-                { key: t('footer.terms'), id: 'terms' },
-                { key: t('footer.cookies'), id: 'cookies' },
-              ].map((item) => (
-                <Link
-                  key={item.id}
-                  href={`/security#${item.id}`}
-                  className="text-xs hover:opacity-80 transition-opacity"
-                  style={{ color: '#44403C' }}
-                  data-testid={`link-legal-${item.id}`}
-                >
-                  {item.key}
-                </Link>
-              ))}
-            </div>
+
           </div>
         </div>
       </footer>
