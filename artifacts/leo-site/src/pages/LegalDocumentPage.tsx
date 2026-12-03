@@ -29,7 +29,8 @@ export default function LegalDocumentPage({ document }: LegalDocumentPageProps) 
       <div className="mx-auto max-w-3xl">
         <header className="border-b border-stone-300 pb-10">
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-amber-800">
-            {t('legal.draftNotice')}
+            {/* 仅隐私政策因托管细节待审而保留草案提示。 */}
+            {document === 'privacy' ? t('legal.draftNotice') : t('legal.documentLabel')}
           </p>
           <h1 className="mt-4 text-4xl font-black tracking-[-0.04em] text-stone-950 sm:text-5xl">
             {t(`legal.${document}.title`)}
@@ -76,6 +77,38 @@ export default function LegalDocumentPage({ document }: LegalDocumentPageProps) 
             ))}
           </section>
         ))}
+
+        {/* 消费争议信息仅在网站使用条款中展示，并链接到官方页面。 */}
+        {document === 'terms' && (
+          <section aria-labelledby="consumer-ral" className="py-8">
+            <h2 id="consumer-ral" className="text-2xl font-bold text-stone-950">
+              {t('legal.consumer.heading')}
+            </h2>
+            <p className="mt-4 leading-7 text-stone-700">{t('legal.consumer.ral')}</p>
+            <p className="mt-4 leading-7 text-stone-700">{t('legal.consumer.cniacc')}</p>
+            <ul className="mt-5 list-disc space-y-3 pl-6 leading-7 text-stone-700">
+              <li>
+                <a className="font-semibold text-amber-800 underline" href="https://www.consumidor.gov.pt/ral-mapa-e-lista-de-entidades" target="_blank" rel="noreferrer">
+                  {t('legal.consumer.ralLink')}
+                </a>
+              </li>
+              <li>
+                <a className="font-semibold text-amber-800 underline" href="https://www.cniacc.pt/pt" target="_blank" rel="noreferrer">
+                  {t('legal.consumer.cniaccLink')}
+                </a>
+              </li>
+              <li>
+                <a className="font-semibold text-amber-800 underline" href="https://www.cniacc.pt/en/territorial-scope" target="_blank" rel="noreferrer">
+                  {t('legal.consumer.scopeLink')}
+                </a>
+              </li>
+            </ul>
+            <p className="mt-5 leading-7 text-stone-700">{t('legal.consumer.complaintsBook')}</p>
+            <a className="mt-3 inline-block font-semibold text-amber-800 underline" href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noreferrer">
+              {t('legal.consumer.complaintsBookLink')}
+            </a>
+          </section>
+        )}
       </div>
     </article>
   );

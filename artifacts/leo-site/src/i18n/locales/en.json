@@ -368,7 +368,7 @@
     }
   },
   "pricingPage": {
-    "demonstrationNotice": "Demonstration pricing. Not a contractual offer.",
+    "demonstrationNotice": "This website is exclusively informational. No purchases, sales, deliveries, exchanges, returns, or payments are made through this website. Displayed prices are demonstrative and do not constitute a contractual offer.",
     "hero": {
       "badge": "Pricing",
       "headline1": "Pay for what you use.",
@@ -581,6 +581,17 @@
   },
   "legal": {
     "draftNotice": "Working draft for final owner and legal review",
+    "documentLabel": "Legal information",
+    "consumer": {
+      "heading": "Alternative Consumer Dispute Resolution (RAL)",
+      "ral": "Where applicable, consumers may use a legally authorized alternative consumer-dispute-resolution entity. Using RAL is not compulsory for every dispute, does not remove the right to go to court, and does not give any one center exclusive jurisdiction over every visitor. No discontinued EU Online Dispute Resolution platform is referenced.",
+      "cniacc": "CNIACC — Centro Nacional de Informação e Arbitragem de Conflitos de Consumo — includes Évora and all other municipalities of the Évora district on its official territorial-coverage page. This information does not state or imply that Shuqi Jia or Leo Software is a CNIACC member.",
+      "ralLink": "Updated RAL entity list — Portal do Consumidor",
+      "cniaccLink": "CNIACC official website",
+      "scopeLink": "CNIACC territorial coverage, including Évora",
+      "complaintsBook": "The official Livro de Reclamações Eletrónico is available below. Whether its use is legally required for a particular separately agreed service depends on the actual consumer-facing activity and applicable law; no special registration status is claimed.",
+      "complaintsBookLink": "Official Livro de Reclamações Eletrónico"
+    },
     "version": "Version 1.0. This version takes effect on the date of its first publication.",
     "owner": {
       "heading": "Proprietor and contact",
@@ -648,6 +659,7 @@
           "heading": "Your rights",
           "paragraphs": [
             "Subject to the conditions and exceptions in applicable data-protection law, you may request access, rectification, erasure, restriction, objection and portability, and may withdraw consent where processing relies on consent. Requests may be sent to support@leooo.pt. We may need proportionate information to verify a request and protect against unauthorized disclosure.",
+            "We respond to privacy requests without undue delay and within one month of receipt where applicable. That period may be extended by two further months where permitted, taking account of request complexity and number; we will inform you within the initial month and explain the reasons. No shorter response promise is made.",
             "You may complain to the Portuguese supervisory authority, CNPD — Comissão Nacional de Proteção de Dados. CNPD contact and complaint channels are available at https://www.cnpd.pt/. You may also contact us first so we can try to resolve your concern.",
             "Providing technical delivery data is inherent in requesting a website over the internet; without the necessary connection data, the site cannot be delivered. Contact information is optional, but we may be unable to respond without sufficient contact details."
           ]
@@ -676,7 +688,7 @@
           "heading": "Demonstration pricing",
           "paragraphs": [
             "Displayed prices and hardware selections are demonstration content only and do not constitute a contractual offer. Actual scope, compatibility, availability and commercial terms must be agreed separately in the appropriate document.",
-            "No free-trial, cancellation, payment-method, currency-support or commercial-guarantee commitment arises from the demonstration website."
+            "The website provides no online purchase, delivery, exchange, return, refund or subscription-cancellation process, so those matters do not arise through this website. Any separately agreed POS or software service is governed by its own applicable contract and mandatory law. No free-trial, payment-method, currency-support or commercial-guarantee commitment arises from the demonstration website."
           ]
         },
         {

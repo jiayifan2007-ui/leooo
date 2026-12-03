@@ -368,7 +368,7 @@
     }
   },
   "pricingPage": {
-    "demonstrationNotice": "Preços de demonstração. Não constitui uma oferta contratual.",
+    "demonstrationNotice": "Este website é exclusivamente informativo. Não são efetuadas compras, vendas, entregas, trocas, devoluções ou pagamentos através deste website. Os preços apresentados são demonstrativos e não constituem uma oferta contratual.",
     "hero": {
       "badge": "Preços",
       "headline1": "Pague pelo que usa.",
@@ -581,6 +581,17 @@
   },
   "legal": {
     "draftNotice": "Minuta de trabalho sujeita a revisão final pelo titular e por um jurista",
+    "documentLabel": "Informação legal",
+    "consumer": {
+      "heading": "Resolução Alternativa de Litígios de Consumo",
+      "ral": "Em caso de litígio de consumo, o consumidor pode recorrer, quando aplicável, a uma entidade de Resolução Alternativa de Litígios de Consumo legalmente autorizada. A lista atualizada dessas entidades está disponível no Portal do Consumidor. O recurso à RAL não é obrigatório para todos os litígios, não elimina o direito de recorrer aos tribunais e não atribui a um centro jurisdição exclusiva sobre todos os visitantes. Não se faz referência à descontinuada plataforma europeia de resolução de litígios em linha.",
+      "cniacc": "O CNIACC — Centro Nacional de Informação e Arbitragem de Conflitos de Consumo — inclui Évora e todos os outros municípios do distrito de Évora na respetiva informação oficial de abrangência territorial. Esta informação não declara nem sugere que Shuqi Jia ou Leo Software seja membro/aderente do CNIACC.",
+      "ralLink": "Lista atualizada de entidades RAL — Portal do Consumidor",
+      "cniaccLink": "Website oficial do CNIACC",
+      "scopeLink": "Abrangência territorial do CNIACC, incluindo Évora",
+      "complaintsBook": "Disponibiliza-se abaixo o acesso ao Livro de Reclamações Eletrónico oficial. A obrigatoriedade da sua utilização num serviço acordado separadamente depende da atividade efetivamente dirigida a consumidores e da legislação aplicável; não se reivindica qualquer estatuto especial de registo.",
+      "complaintsBookLink": "Livro de Reclamações Eletrónico oficial"
+    },
     "version": "Versão 1.0. Esta versão entra em vigor na data da sua primeira publicação.",
     "owner": {
       "heading": "Titular e contactos",
@@ -648,6 +659,7 @@
           "heading": "Direitos dos visitantes",
           "paragraphs": [
             "Nos termos e com as exceções da legislação aplicável, pode pedir acesso, retificação, apagamento, limitação, oposição e portabilidade e retirar o consentimento quando este seja o fundamento. Envie pedidos para support@leooo.pt. Poderemos solicitar informação proporcionada para verificar o pedido e impedir divulgações não autorizadas.",
+            "Respondemos aos pedidos de privacidade sem demora injustificada e no prazo de um mês a contar da receção, quando aplicável. Esse prazo pode ser prorrogado por mais dois meses quando permitido, tendo em conta a complexidade e o número de pedidos; informaremos dentro do primeiro mês e explicaremos os motivos. Não prometemos um prazo mais curto.",
             "Pode apresentar reclamação à CNPD — Comissão Nacional de Proteção de Dados. Os contactos e canais de reclamação estão disponíveis em https://www.cnpd.pt/. Pode também contactar-nos primeiro para tentarmos resolver a questão.",
             "Os dados técnicos essenciais decorrem do próprio pedido de acesso pela internet; sem os dados de ligação necessários, o website não pode ser fornecido. Os contactos são opcionais, mas poderemos não conseguir responder sem informação de contacto suficiente."
           ]
@@ -676,7 +688,7 @@
           "heading": "Preços de demonstração",
           "paragraphs": [
             "Os preços e seleções de hardware apresentados são apenas conteúdos de demonstração e não constituem uma oferta contratual. O âmbito, compatibilidade, disponibilidade e condições comerciais reais devem ser acordados separadamente no documento adequado.",
-            "Não decorrem do website compromissos de teste gratuito, cancelamento, métodos de pagamento, moedas suportadas ou garantias comerciais."
+            "O website não disponibiliza processos de compra online, entrega, troca, devolução, reembolso ou cancelamento de subscrições, pelo que essas situações não se colocam através deste website. Qualquer serviço POS ou de software acordado separadamente rege-se pelo respetivo contrato e pela legislação imperativa aplicável. Não decorrem do website compromissos de teste gratuito, métodos de pagamento, moedas suportadas ou garantias comerciais."
           ]
         },
         {
