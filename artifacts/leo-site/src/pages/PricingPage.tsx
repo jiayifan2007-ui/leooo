@@ -129,23 +129,14 @@ function buildHardware(t: TFunction) {
   ];
 }
 
-function buildFaqs(t: TFunction) {
-  return t('pricingPage.faq.items', { returnObjects: true }) as unknown as {
-    q: string;
-    a: string;
-  }[];
-}
-
 export default function PricingPage() {
   const { t } = useTranslation();
   const tiers = buildTiers(t);
   const products = buildProducts(t);
   const hardware = buildHardware(t);
-  const faqs = buildFaqs(t);
   const [selectedTier, setSelectedTier] = useState<TierId>('pro');
   const [selectedHardware, setSelectedHardware] = useState<HardwareId[]>([]);
   const [expandedProduct, setExpandedProduct] = useState<ProductId | null>('restaurant');
-  const [openFaq, setOpenFaq] = useState<number | null>(null);
   const selectedTierData = tiers.find((tier) => tier.id === selectedTier) ?? tiers[1];
   const selectedHardwareData = hardware.filter((item) => selectedHardware.includes(item.id));
   const hardwareTotal = selectedHardwareData.reduce((total, item) => total + item.price, 0);
@@ -183,6 +174,10 @@ export default function PricingPage() {
           </h1>
           <p className="mt-7 max-w-2xl text-lg leading-relaxed" style={{ color: '#A8A29E' }}>
             {t('pricingPage.hero.sub')}
+          </p>
+          {/* 明确价格仅用于展示，避免构成购买要约。 */}
+          <p className="mt-4 max-w-2xl text-sm font-semibold leading-relaxed" style={{ color: '#F59E0B' }}>
+            {t('pricingPage.demonstrationNotice')}
           </p>
           <button
             type="button"
@@ -447,43 +442,6 @@ export default function PricingPage() {
                 <span className="text-sm font-medium" style={{ color: '#A8A29E' }}>{item}</span>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="border-t px-6 py-24" style={{ borderColor: '#292524' }}>
-        <div className="mx-auto max-w-3xl">
-          <div className="mb-12">
-            <p className="mb-3 text-xs font-bold uppercase tracking-widest" style={{ color: '#F59E0B' }}>
-              {t('pricingPage.faq.eyebrow')}
-            </p>
-            <h2 className="font-black tracking-[-0.04em]" style={{ color: '#F5F5F4', fontSize: 'clamp(32px, 5vw, 52px)' }}>
-              {t('pricingPage.faq.headline')}
-            </h2>
-          </div>
-          <div className="space-y-3">
-            {faqs.map((faq, i) => {
-              const open = openFaq === i;
-              return (
-                <div key={i} className="overflow-hidden rounded-xl border transition-colors" style={{ backgroundColor: '#292524', borderColor: open ? '#F59E0B' : '#44403C' }}>
-                  <button
-                    type="button"
-                    className="flex w-full items-center justify-between px-6 py-5 text-left"
-                    onClick={() => setOpenFaq(open ? null : i)}
-                    aria-expanded={open}
-                    data-testid={`button-faq-${i}`}
-                  >
-                    <span className="text-base font-semibold" style={{ color: '#F5F5F4' }}>{faq.q}</span>
-                    <ChevronRight size={18} style={{ color: '#78716C', transform: open ? 'rotate(90deg)' : 'rotate(0deg)', transition: 'transform 0.2s ease' }} />
-                  </button>
-                  {open && (
-                    <div className="px-6 pb-5" style={{ color: '#A8A29E' }} data-testid={`text-faq-answer-${i}`}>
-                      <p className="text-sm leading-relaxed">{faq.a}</p>
-                    </div>
-                  )}
-                </div>
-              );
-            })}
           </div>
         </div>
       </section>

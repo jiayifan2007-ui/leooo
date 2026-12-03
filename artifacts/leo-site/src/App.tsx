@@ -15,6 +15,8 @@ const HomePage = lazy(() => import('@/pages/HomePage'));
 const ProductPage = lazy(() => import('@/pages/ProductPage'));
 const PricingPage = lazy(() => import('@/pages/PricingPage'));
 const SecurityPage = lazy(() => import('@/pages/SecurityPage'));
+// 延迟加载法律文档页面，保持各路由独立可访问。
+const LegalDocumentPage = lazy(() => import('@/pages/LegalDocumentPage'));
 
 const queryClient = new QueryClient();
 
@@ -42,6 +44,10 @@ function Router() {
             <Route path="/product" component={ProductPage} />
             <Route path="/pricing" component={PricingPage} />
             <Route path="/security" component={SecurityPage} />
+            {/* 三份真实草案分别使用稳定的公开路由。 */}
+            <Route path="/privacy"><LegalDocumentPage document="privacy" /></Route>
+            <Route path="/terms"><LegalDocumentPage document="terms" /></Route>
+            <Route path="/cookies"><LegalDocumentPage document="cookies" /></Route>
             <Route component={NotFound} />
           </Switch>
         </Suspense>

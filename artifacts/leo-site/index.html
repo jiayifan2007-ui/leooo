@@ -13,9 +13,8 @@
     <meta name="twitter:title" content="Leo Software" />
     <meta name="twitter:description" content="Leo Software — built on Replit. Update this description to reflect the app." />
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%logo.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- 预加载本地常规字体，避免运行时请求第三方字体服务。 -->
+    <link rel="preload" href="%BASE_URL%fonts/inter-400.ttf" as="font" type="font/ttf" crossorigin>
   </head>
   <body>
     <div id="root"></div>

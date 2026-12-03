@@ -76,14 +76,6 @@ export default function SiteLayout({ children }: SiteLayoutProps) {
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-3">
             <LanguageSwitcher />
-            <a
-              href="#"
-              className="text-sm font-medium transition-colors"
-              style={{ color: '#78716C' }}
-              data-testid="link-sign-in"
-            >
-              {t('nav.signIn')}
-            </a>
             <Link
               href="/pricing"
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-sm font-bold transition-all hover:scale-105"
@@ -171,35 +163,21 @@ export default function SiteLayout({ children }: SiteLayoutProps) {
             {[
               {
                 heading: t('footer.productHeading'),
+                // 仅保留可实际访问的产品与价格入口。
                 links: [
                   { label: t('footer.features'), href: '/product' },
                   { label: t('footer.pricing'), href: '/pricing' },
-                  { label: t('footer.changelog'), href: '#' },
-                  { label: t('footer.roadmap'), href: '#' },
-                ],
-              },
-              {
-                heading: t('footer.industriesHeading'),
-                links: [
-                  { label: t('footer.restaurants'), href: '#' },
-                  { label: t('footer.retail'), href: '#' },
-                  { label: t('footer.warehouses'), href: '#' },
-                  { label: t('footer.cafes'), href: '#' },
-                ],
-              },
-              {
-                heading: t('footer.companyHeading'),
-                links: [
-                  { label: t('footer.about'), href: '#' },
-                  { label: t('footer.blog'), href: '#' },
-                  { label: t('footer.careers'), href: '#' },
-                  { label: t('footer.press'), href: '#' },
                 ],
               },
               {
                 heading: t('footer.legalHeading'),
-                // 在法律正文获批前，仅保留指向真实安全说明的入口。
-                links: [{ label: t('footer.security'), href: '/security' }],
+                // 法律链接分别指向对应的真实文档页面。
+                links: [
+                  { label: t('footer.privacyPolicy'), href: '/privacy' },
+                  { label: t('footer.termsOfService'), href: '/terms' },
+                  { label: t('footer.cookies'), href: '/cookies' },
+                  { label: t('footer.security'), href: '/security' },
+                ],
               },
             ].map((col) => (
               <div key={col.heading} className="space-y-4">

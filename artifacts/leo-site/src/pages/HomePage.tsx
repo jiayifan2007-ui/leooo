@@ -610,6 +610,10 @@ function PricingPreview() {
           <p className="text-lg mt-4" style={{ color: '#78716C' }}>
             {t('home.pricing.sub')}
           </p>
+          {/* 首页价格同样标注为非合约演示内容。 */}
+          <p className="mx-auto mt-4 max-w-2xl text-sm font-semibold" style={{ color: '#F59E0B' }}>
+            {t('pricingPage.demonstrationNotice')}
+          </p>
         </div>
 
         <div className="grid md:grid-cols-3 gap-6 mb-10">

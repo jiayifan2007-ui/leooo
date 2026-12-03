@@ -368,6 +368,7 @@
     }
   },
   "pricingPage": {
+    "demonstrationNotice": "Preços de demonstração. Não constitui uma oferta contratual.",
     "hero": {
       "badge": "Preços",
       "headline1": "Pague pelo que usa.",
@@ -386,7 +387,7 @@
       "mostPopular": "Mais popular",
       "starterCta": "Explorar planos",
       "proCta": "Explorar planos",
-      "enterpriseCta": "Falar com vendas",
+      "enterpriseCta": "Ver opções",
       "starterFeatures": [
         "Até 3 terminais",
         "Controlo de inventário (500 SKU)",
@@ -425,19 +426,19 @@
       "detailsLabel": "O que está incluído",
       "hardwareEyebrow": "Hardware opcional",
       "hardwareHeadline": "Adicione o que a sua operação precisa.",
-      "hardwareDesc": "O hardware é opcional e comprado uma única vez. Adicione itens à sua estimativa sem perder de vista o plano escolhido.",
+      "hardwareDesc": "Selecione hardware opcional para explorar configurações e totais de demonstração.",
       "hardwareProduct": "Hardware",
-      "hardwarePrice": "Preço",
-      "hardwareType": "Faturação",
-      "hardwareAction": "Configuração",
-      "oneTime": "Compra única",
+      "hardwarePrice": "Preço de demonstração",
+      "hardwareType": "Categoria de apresentação",
+      "hardwareAction": "Configurar",
+      "oneTime": "Item de demonstração",
       "add": "Adicionar",
       "remove": "Remover",
-      "summaryEyebrow": "A sua estimativa",
-      "summaryHeadline": "Um total claro antes de começar.",
+      "summaryEyebrow": "Estimativa de demonstração",
+      "summaryHeadline": "Explore o total de uma configuração de exemplo.",
       "noneSelected": "Nenhum hardware opcional selecionado",
-      "firstMonth": "Primeiro mês estimado",
-      "recurring": "Depois, por mês",
+      "firstMonth": "Total inicial de demonstração",
+      "recurring": "Valor mensal apresentado",
       "products": {
         "restaurant": {
           "name": "POS para restaurantes",
@@ -569,18 +570,6 @@
         "Guias de onboarding"
       ]
     },
-    "faq": {
-      "eyebrow": "Perguntas",
-      "headline": "Tudo o que precisa de saber.",
-      "items": [
-        { "q": "Existe um teste gratuito?", "a": "Contacte a Leo Software para saber a disponibilidade atual de planos e testes." },
-        { "q": "Posso mudar de plano mais tarde?", "a": "Contacte a Leo Software para conhecer as condições aplicáveis à mudança de plano." },
-        { "q": "Que métodos de pagamento aceitam?", "a": "Contacte a Leo Software para confirmar os métodos de pagamento atualmente suportados." },
-        { "q": "O Leo suporta várias moedas?", "a": "Contacte a Leo Software para confirmar as moedas suportadas na sua operação." },
-        { "q": "Com que hardware funciona o Leo?", "a": "Contacte a Leo Software para confirmar a compatibilidade com o seu hardware." },
-        { "q": "Como são tratados os dados?", "a": "Os detalhes de privacidade e alojamento serão publicados depois de verificadas as informações operacionais relevantes." }
-      ]
-    },
     "cta": {
       "eyebrow": "Pronto para uma operação mais eficiente?",
       "headline1": "O seu próximo turno começa",
@@ -588,6 +577,184 @@
       "desc": "Reúna vendas, inventário e operações diárias numa única plataforma.",
       "button": "Explorar planos",
       "seeProduct": "Ver o produto"
+    }
+  },
+  "legal": {
+    "draftNotice": "Minuta de trabalho sujeita a revisão final pelo titular e por um jurista",
+    "version": "Versão 1.0. Esta versão entra em vigor na data da sua primeira publicação.",
+    "owner": {
+      "heading": "Titular e contactos",
+      "identity": "Shuqi Jia, Empresário em Nome Individual, titular da designação comercial Leo Software. Leo Software e Leoooing são designações comerciais/de produtos, não entidades jurídicas separadas.",
+      "address": "Morada registada: Rua Freiria de Baixo 25, Évora, Portugal.",
+      "nipc": "NIPC: 287868656.",
+      "cae": "CAE/CIRS principal: 62100 — Atividades de programação informática. Este código não é um número de registo comercial."
+    },
+    "privacy": {
+      "title": "Política de Privacidade",
+      "introduction": "Esta minuta explica o tratamento de dados pessoais decorrente das visitas ao website informativo público leooo.pt. Não descreve as práticas separadas da aplicação Leoooing nem dos serviços POS.",
+      "sections": [
+        {
+          "heading": "Responsável pelo tratamento e contacto de privacidade",
+          "paragraphs": [
+            "O responsável pelo tratamento é Shuqi Jia, Empresário em Nome Individual, titular da designação comercial Leo Software, com a identidade e os contactos indicados acima.",
+            "Os pedidos de informação e de exercício de direitos podem ser enviados para support@leooo.pt ou +351 920 365 411. Não está atualmente nomeado um Encarregado de Proteção de Dados."
+          ]
+        },
+        {
+          "heading": "Atividade no website e fontes dos dados",
+          "paragraphs": [
+            "O website não tem contas, registo, compra online, checkout, subscrição nem pagamentos. Não pedimos aos visitantes dados de perfil, fidelização ou pagamento através deste website.",
+            "Durante o acesso, o GitHub Pages e o navegador tratam informação técnica como o URL solicitado, endereço IP, data e hora do pedido, informação do navegador e dispositivo e registos técnicos normais. Estes dados provêm automaticamente do dispositivo e da ligação necessária ao acesso.",
+            "Se nos contactar por e-mail ou telefone, recebemos os contactos e o conteúdo que decidir fornecer."
+          ]
+        },
+        {
+          "heading": "Preferência de idioma e Local Storage",
+          "paragraphs": [
+            "O website guarda o idioma selecionado no Local Storage do próprio website, sob a chave leo-site-language, para recordar a escolha entre páginas e visitas. Permanece até o visitante limpar os dados do website no navegador.",
+            "Esta preferência não é usada para publicidade nem rastreamento entre websites. A Política de Cookies explica como a eliminar."
+          ]
+        },
+        {
+          "heading": "Finalidades e fundamentos jurídicos",
+          "paragraphs": [
+            "Os dados técnicos são usados para disponibilizar, proteger e diagnosticar o website, com fundamento no interesse legítimo em manter um website seguro e funcional e, quando aplicável, em diligências solicitadas pelo visitante para aceder aos conteúdos.",
+            "A preferência de idioma recorda uma escolha explícita do visitante e serve exclusivamente para fornecer essa funcionalidade solicitada.",
+            "As comunicações recebidas são usadas para responder e manter o seguimento necessário, com fundamento no interesse legítimo em responder e, quando relevante, em diligências pré-contratuais ou obrigações jurídicas. Pedimos que não envie dados sensíveis desnecessários nos contactos gerais."
+          ]
+        },
+        {
+          "heading": "Alojamento, destinatários e ligações externas",
+          "paragraphs": [
+            "A GitHub, Inc. fornece o alojamento GitHub Pages. A entrega técnica e os registos podem ser tratados por esse fornecedor ao abrigo dos termos e condições de privacidade aplicáveis. O período exato de conservação dos registos, as localizações de tratamento e as garantias de transferências internacionais devem ser confirmados nas condições aplicáveis a este website antes da publicação final.",
+            "Os tipos de letra estão alojados localmente e não são pedidos ao Google Fonts. O website não incorpora intencionalmente analítica, píxeis de publicidade, gestores de etiquetas, armazenamento de marketing nem rastreadores opcionais.",
+            "As ligações governamentais só abrem quando selecionadas. O destino trata depois a visita segundo as suas próprias políticas; não é necessário abrir essas ligações para utilizar este website."
+          ]
+        },
+        {
+          "heading": "Transferências internacionais",
+          "paragraphs": [
+            "A utilização de um fornecedor global pode envolver tratamento fora de Portugal ou do Espaço Económico Europeu. Os mecanismos e garantias aplicáveis devem ser confirmados com as condições atuais do GitHub antes da publicação final. Esta minuta não afirma um mecanismo de transferência nem uma região de alojamento específicos."
+          ]
+        },
+        {
+          "heading": "Conservação",
+          "paragraphs": [
+            "A preferência de idioma permanece no dispositivo até ser eliminada pelo visitante. Não se fixa aqui um prazo inexistente para os registos do fornecedor: a respetiva conservação depende das condições aplicáveis e requer confirmação final pelo titular e por um jurista.",
+            "A correspondência é conservada apenas durante o tempo razoavelmente necessário para responder e assegurar o seguimento, ou por mais tempo quando exista uma obrigação jurídica ou necessidade de declaração, exercício ou defesa de um direito num processo judicial."
+          ]
+        },
+        {
+          "heading": "Direitos dos visitantes",
+          "paragraphs": [
+            "Nos termos e com as exceções da legislação aplicável, pode pedir acesso, retificação, apagamento, limitação, oposição e portabilidade e retirar o consentimento quando este seja o fundamento. Envie pedidos para support@leooo.pt. Poderemos solicitar informação proporcionada para verificar o pedido e impedir divulgações não autorizadas.",
+            "Pode apresentar reclamação à CNPD — Comissão Nacional de Proteção de Dados. Os contactos e canais de reclamação estão disponíveis em https://www.cnpd.pt/. Pode também contactar-nos primeiro para tentarmos resolver a questão.",
+            "Os dados técnicos essenciais decorrem do próprio pedido de acesso pela internet; sem os dados de ligação necessários, o website não pode ser fornecido. Os contactos são opcionais, mas poderemos não conseguir responder sem informação de contacto suficiente."
+          ]
+        },
+        {
+          "heading": "Decisões automatizadas e alterações",
+          "paragraphs": [
+            "Este website informativo não realiza decisões exclusivamente automatizadas nem definição de perfis com efeitos jurídicos ou efeitos significativos semelhantes.",
+            "Alterações materiais serão publicadas nesta página com uma nova versão. Quando exigido, será dada informação adicional por um canal adequado."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Termos de Utilização do Website",
+      "introduction": "Estes termos em minuta aplicam-se apenas ao website informativo leooo.pt. Não constituem o contrato completo de comerciantes POS B2B nem os termos B2C da aplicação Leoooing, que exigem documentos e revisão separados.",
+      "sections": [
+        {
+          "heading": "Finalidade informativa",
+          "paragraphs": [
+            "O website apresenta informação geral sobre produtos, funcionalidades, segurança e configurações de demonstração Leo Software. Os conteúdos destinam-se a avaliação geral e não constituem aconselhamento técnico, jurídico, fiscal ou outro aconselhamento profissional.",
+            "Não são criadas contas, registos, compras, subscrições, checkouts nem pagamentos através deste website. A simples navegação ou seleção de opções de demonstração não forma uma conta, compra, subscrição, pagamento ou contrato de serviço."
+          ]
+        },
+        {
+          "heading": "Preços de demonstração",
+          "paragraphs": [
+            "Os preços e seleções de hardware apresentados são apenas conteúdos de demonstração e não constituem uma oferta contratual. O âmbito, compatibilidade, disponibilidade e condições comerciais reais devem ser acordados separadamente no documento adequado.",
+            "Não decorrem do website compromissos de teste gratuito, cancelamento, métodos de pagamento, moedas suportadas ou garantias comerciais."
+          ]
+        },
+        {
+          "heading": "Utilização aceitável",
+          "paragraphs": [
+            "Pode utilizar o website para fins informativos lícitos. Não pode tentar acessos não autorizados, perturbar o serviço, introduzir código malicioso, recolher conteúdos de forma que prejudique materialmente o serviço, falsear afiliações nem usar os conteúdos ilicitamente.",
+            "As interações de demonstração não provam que uma configuração foi encomendada, reservada ou ativada."
+          ]
+        },
+        {
+          "heading": "Propriedade intelectual",
+          "paragraphs": [
+            "Os textos originais, apresentação visual, marcas e código estão protegidos pela legislação aplicável, sem prejuízo de direitos e licenças de terceiros. Leo Software e Leoooing são designações comerciais/de produtos do titular identificado acima.",
+            "É permitida a visualização limitada, ligação e citação razoável para fins lícitos quando a lei o permita. O acesso não transfere propriedade nem concede uma licença ampla."
+          ]
+        },
+        {
+          "heading": "Ligações externas e disponibilidade",
+          "paragraphs": [
+            "As ligações governamentais são fornecidas por conveniência e só abrem quando selecionadas. A disponibilidade e os conteúdos dependem dos respetivos operadores.",
+            "Procuramos manter a informação clara e o website acessível, mas não garantimos disponibilidade ininterrupta nem que todos os conteúdos estejam completos, atualizados ou sejam adequados a uma operação específica. Podemos efetuar correções sem criar um compromisso contratual. Nada nestes termos exclui responsabilidade ou direitos obrigatórios quando essa exclusão seja proibida por lei."
+          ]
+        },
+        {
+          "heading": "Termos separados e contactos",
+          "paragraphs": [
+            "As subscrições POS B2B e a utilização B2C da aplicação de fidelização regem-se pelos seus próprios termos e informações de privacidade, que devem ser revistos separadamente antes da utilização.",
+            "Envie questões sobre estes termos para support@leooo.pt ou +351 920 365 411."
+          ]
+        },
+        {
+          "heading": "Lei aplicável e alterações",
+          "paragraphs": [
+            "Estes termos regem-se pela lei portuguesa. Os litígios são submetidos aos tribunais com jurisdição nos termos da lei aplicável, preservando os direitos obrigatórios dos consumidores e as regras imperativas de jurisdição quando aplicáveis.",
+            "Alterações materiais serão publicadas com uma nova versão. O acesso técnico continuado não cria, por si só, uma compra ou subscrição."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Política de Cookies",
+      "introduction": "Esta minuta distingue cookies de Local Storage e descreve as tecnologias efetivamente usadas pelo leooo.pt.",
+      "sections": [
+        {
+          "heading": "Cookies e tecnologias semelhantes",
+          "paragraphs": [
+            "Cookies são pequenos registos guardados pelo navegador; Local Storage é um mecanismo distinto para conservar dados de um website. Este website usa uma preferência de idioma em Local Storage do próprio website; a aplicação não instala cookies de publicidade ou analítica.",
+            "A aplicação atual não contém analítica, píxeis de publicidade, gestores de etiquetas, armazenamento de marketing nem rastreadores opcionais. Por isso, não apresentamos um aviso de consentimento meramente decorativo."
+          ]
+        },
+        {
+          "heading": "Preferência de idioma",
+          "paragraphs": [
+            "Nome: leo-site-language. Fornecedor: website leooo.pt, primeira parte. Finalidade: recordar o idioma escolhido. Categoria: armazenamento estritamente funcional de preferência. Duração: até o visitante limpar os dados do website no navegador.",
+            "A preferência não é usada para identificar visitantes noutros websites nem criar perfis publicitários."
+          ]
+        },
+        {
+          "heading": "Tipos de letra e entrega técnica",
+          "paragraphs": [
+            "Os ficheiros Inter são servidos a partir dos recursos estáticos do próprio website; o carregamento normal não contacta o Google Fonts.",
+            "O alojamento GitHub Pages pode tratar pedidos e registos técnicos normais para fornecer e proteger o website. Isto não é um cookie publicitário criado pelo website nem um rastreador opcional; o tratamento pelo fornecedor é descrito na Política de Privacidade e depende da revisão final das condições aplicáveis."
+          ]
+        },
+        {
+          "heading": "Gerir dados do website",
+          "paragraphs": [
+            "Pode eliminar a preferência limpando os dados de leooo.pt nas definições de privacidade ou websites do navegador. As instruções variam por navegador e dispositivo. Bloquear todo o armazenamento pode fazer o website esquecer o idioma, mantendo as páginas públicas legíveis.",
+            "A introdução de tecnologias opcionais exigirá atualização desta política e, quando legalmente exigido, um mecanismo de consentimento válido antes da sua ativação."
+          ]
+        },
+        {
+          "heading": "Atualizações",
+          "paragraphs": [
+            "Alterações materiais a esta Política de Cookies serão publicadas com uma nova versão. Envie questões para support@leooo.pt."
+          ]
+        }
+      ]
     }
   },
   "notFound": {
