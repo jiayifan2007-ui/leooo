@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from 'wouter';
 import { useTranslation } from 'react-i18next';
 import RevealItem from '@/components/RevealItem';
+import LiquidBackdrop from '@/components/LiquidBackdrop';
 import {
   ArrowRight,
   Check,
@@ -66,6 +67,9 @@ function Hero() {
         </span>
       </div>
 
+      {/* 在水印和正文之间加入液体融合遮罩。 */}
+      <LiquidBackdrop />
+
       <div className="relative z-10 max-w-6xl mx-auto px-6 py-24">
         {/* Badge */}
         <div
@@ -125,6 +129,16 @@ function Hero() {
             {t('home.hero.demo')}
             <ChevronRight size={18} />
           </Link>
+        </div>
+
+        {/* 用简短口号强化品牌节奏，不加入未经核实的年限或客户数字。 */}
+        <div className="mt-10 grid max-w-3xl gap-x-8 gap-y-3 sm:grid-cols-2" data-testid="hero-slogans">
+          {(t('home.hero.slogans', { returnObjects: true }) as string[]).map((slogan, index) => (
+            <p key={slogan} className="flex items-center gap-3 text-sm font-bold leading-6 text-stone-900">
+              <span className="h-2 w-2 shrink-0 rounded-full bg-amber-200" aria-hidden="true" />
+              <span className={index === 0 ? 'text-base font-black' : ''}>{slogan}</span>
+            </p>
+          ))}
         </div>
 
         {/* Scroll indicator */}

@@ -42,8 +42,14 @@
       "headline2": "Your",
       "headline3": "Business.",
       "sub": "One system for restaurants, retail, and warehouses. Real-time inventory, payments, and analytics — all in one place.",
-      "cta": "Get started free",
+      "cta": "Explore plans",
       "demo": "Watch demo",
+      "slogans": [
+        "Over 10 years transforming the POS industry.",
+        "More than 500 businesses chose us as their option.",
+        "Faster. Smoother. Every single sale.",
+        "Tell us what you need. We improve with you."
+      ],
       "scroll": "Scroll to explore"
     },
     "stats": {
