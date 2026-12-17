@@ -44,13 +44,13 @@
       "sub": "面向餐厅、零售和仓储的统一系统。实时库存、支付和数据分析——一站式完成。",
       "cta": "了解套餐",
       "demo": "观看演示",
-      "slogans": [
-        "深耕 POS 行业超过 10 年。",
-        "超过 500 家商户选择我们。",
-        "每一笔销售，都更快速、更流畅。",
-        "说出你的需求，我们一起做得更好。"
-      ],
       "scroll": "向下滚动探索"
+    },
+    "highlights": {
+      "experience": "年深耕 POS 行业。",
+      "businesses": "家商户选择我们。",
+      "speed": "每一笔销售，都更快速、更流畅。",
+      "collaboration": "说出你的需求，我们一起做得更好。"
     },
     "stats": {
       "biz": "全球企业用户",
@@ -381,43 +381,42 @@
       "headline2": "不多花一分。",
       "sub": "比较可用的套餐和产品选项。"
     },
+    "commercialNotes": "按月付款：前 3 个月免费。所有价格均不含 IVA。",
     "tiers": {
-      "starterName": "基础版",
-      "proName": "专业版",
-      "enterpriseName": "企业版",
+      "restaurantName": "餐厅",
+      "storeName": "商店",
+      "warehouseName": "零售",
+      "erpName": "ERP",
       "perMonth": "/月",
-      "custom": "定制",
-      "starterDesc": "单店企业今天上线所需的一切。",
-      "proDesc": "为快速发展的企业打造的完整平台。",
-      "enterpriseDesc": "面向大型运营的专用基础设施和服务等级协议。",
-      "mostPopular": "最受欢迎",
-      "starterCta": "了解套餐",
-      "proCta": "了解套餐",
-      "enterpriseCta": "查看方案",
-      "starterFeatures": [
-        "最多3台收银终端",
-        "库存管理（500 SKU）",
-        "银行卡和现金支付",
-        "每日收入报表",
-        "邮件支持"
-      ],
-      "proFeatures": [
-        "无限收银终端",
-        "无限库存 SKU",
-        "多门店（最多5个门店）",
-        "员工考勤和访问控制",
-        "实时数据分析仪表盘",
-        "优先支持与上线指导通话",
-        "API 访问"
-      ],
-      "enterpriseFeatures": [
-        "无限门店",
-        "自定义集成和 API 访问",
-        "专属客户经理",
-        "定制服务安排",
-        "现场培训与上线部署",
-        "自定义报表"
-      ]
+      "perYear": "/年",
+      "erpPrice": "€1,099 起",
+      "custom": "€1,099 起/年",
+      "alternativePrice": "另一方案：{{price}}",
+      "restaurantDesc": "原价 €600，现价 €550，或每月 €49.99。",
+      "storeDesc": "€500，或每月 €41.99。",
+      "warehouseDesc": "原价 €550，或每月 €43.99。",
+      "erpDesc": "ERP 每年 €1,099 起。",
+      "viewOptions": "查看方案",
+      "restaurantFeatures": ["餐厅 POS", "月付前 3 个月免费", "不含 IVA"],
+      "storeFeatures": ["商店 POS", "月付前 3 个月免费", "不含 IVA"],
+      "warehouseFeatures": ["零售 POS", "月付前 3 个月免费", "不含 IVA"],
+      "erpFeatures": ["ERP", "年费 €1,099 起", "不含 IVA"]
+    },
+    "extras": {
+      "labelPrinter": "饮品标签打印机",
+      "touchComputer": "触摸屏电脑",
+      "cashDrawer": "钱箱",
+      "thermalPrinter": "热敏打印机",
+      "wifiPrinter": "Wi-Fi 热敏打印机",
+      "customerDisplay": "客户显示器",
+      "qrSmall": "小店——扫码点餐",
+      "qrMedium": "中型店——扫码点餐",
+      "qrLarge": "大店——扫码点餐",
+      "waiterPhone": "服务员手机点餐",
+      "waiterTablet": "服务员平板点餐",
+      "from": "此价格起",
+      "qrOrdering": "扫码点餐套餐",
+      "perDevice": "每台设备"
     },
     "comparison": {
       "start": "查看套餐",

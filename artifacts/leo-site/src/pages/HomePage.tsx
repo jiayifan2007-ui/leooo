@@ -49,25 +49,7 @@ function Hero() {
       className="relative min-h-[100dvh] flex flex-col justify-center overflow-hidden pt-20"
       style={{ background: 'linear-gradient(135deg, #F59E0B 0%, #D97706 60%, #B45309 100%)' }}
     >
-      {/* Decorative watermark */}
-      <div
-        className="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden"
-        aria-hidden="true"
-      >
-        <span
-          className="font-black opacity-[0.06]"
-          style={{
-            fontSize: 'clamp(200px, 40vw, 480px)',
-            color: '#0C0A09',
-            letterSpacing: '-0.05em',
-            lineHeight: 1,
-          }}
-        >
-          LEO
-        </span>
-      </div>
-
-      {/* 在水印和正文之间加入液体融合遮罩。 */}
+      {/* 底部立体起伏和 LEO 拉扯由同一鼠标位置驱动。 */}
       <LiquidBackdrop />
 
       <div className="relative z-10 max-w-6xl mx-auto px-6 py-24">
@@ -131,22 +113,92 @@ function Hero() {
           </Link>
         </div>
 
-        {/* 用简短口号强化品牌节奏，不加入未经核实的年限或客户数字。 */}
-        <div className="mt-10 grid max-w-3xl gap-x-8 gap-y-3 sm:grid-cols-2" data-testid="hero-slogans">
-          {(t('home.hero.slogans', { returnObjects: true }) as string[]).map((slogan, index) => (
-            <p key={slogan} className="flex items-center gap-3 text-sm font-bold leading-6 text-stone-900">
-              <span className="h-2 w-2 shrink-0 rounded-full bg-amber-200" aria-hidden="true" />
-              <span className={index === 0 ? 'text-base font-black' : ''}>{slogan}</span>
-            </p>
-          ))}
-        </div>
-
         {/* Scroll indicator */}
         <div className="mt-20 flex items-center gap-3" style={{ color: '#0C0A09' }}>
           <div className="w-12 h-px" style={{ backgroundColor: '#0C0A09' }} />
           <span className="text-xs font-bold tracking-widest uppercase opacity-60">
             {t('home.hero.scroll')}
           </span>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// 数字进入视野后从 1 快速递增，减少动态效果时直接显示最终值。
+function CountUp({ end }: { end: number }) {
+  // 保存数字节点以观察进入视野的时机。
+  const ref = useRef<HTMLSpanElement>(null);
+  // 初始值按需求从 1 开始。
+  const [value, setValue] = useState(1);
+
+  // 只触发一次短促的计数动画。
+  useEffect(() => {
+    // 当前节点不存在时无需观察。
+    const node = ref.current;
+    if (!node) return;
+    // 减少动态效果时直接展示最终数字。
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setValue(end);
+      return;
+    }
+    // 保存动画帧编号，便于卸载时取消。
+    let frame = 0;
+    // 观察数字是否进入视口。
+    const observer = new IntersectionObserver(([entry]) => {
+      // 未进入视口时保持初始值。
+      if (!entry.isIntersecting) return;
+      // 立即停止后续观察，避免重复播放。
+      observer.disconnect();
+      // 记录动画开始时间。
+      const start = performance.now();
+      // 用 850 毫秒完成快速计数。
+      const animate = (now: number) => {
+        // 将进度限制在 0 到 1。
+        const progress = Math.min((now - start) / 850, 1);
+        // 使用缓出曲线让结束阶段自然减速。
+        const eased = 1 - Math.pow(1 - progress, 3);
+        // 计算并显示当前整数。
+        setValue(Math.round(1 + (end - 1) * eased));
+        // 动画未完成时继续请求下一帧。
+        if (progress < 1) frame = requestAnimationFrame(animate);
+      };
+      // 启动计数动画。
+      frame = requestAnimationFrame(animate);
+    }, { threshold: 0.5 });
+    // 开始观察数字节点。
+    observer.observe(node);
+    // 卸载时停止观察和动画。
+    return () => {
+      observer.disconnect();
+      cancelAnimationFrame(frame);
+    };
+  }, [end]);
+
+  // 输出带加号的统计数字。
+  return <span ref={ref}>{value}+</span>;
+}
+
+// 独立品牌栏目将两项统计与两句服务口号分开呈现。
+function BrandHighlights() {
+  // 读取当前语言的栏目内容。
+  const { t } = useTranslation();
+
+  // 使用深色独立区块与首屏形成明确分隔。
+  return (
+    <section className="border-y border-stone-800 bg-stone-950 px-6 py-16 text-stone-100" data-testid="brand-highlights">
+      <div className="mx-auto grid max-w-6xl gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="border-l-2 border-amber-400 pl-5">
+          <p className="text-5xl font-black tracking-tight text-amber-400"><CountUp end={10} /></p>
+          <p className="mt-3 text-sm font-semibold leading-6 text-stone-300">{t('home.highlights.experience')}</p>
+        </div>
+        <div className="border-l-2 border-amber-400 pl-5">
+          <p className="text-5xl font-black tracking-tight text-amber-400"><CountUp end={500} /></p>
+          <p className="mt-3 text-sm font-semibold leading-6 text-stone-300">{t('home.highlights.businesses')}</p>
+        </div>
+        <div className="border-l-2 border-stone-700 pl-5 lg:col-span-2">
+          <p className="text-2xl font-black leading-tight text-stone-50">{t('home.highlights.speed')}</p>
+          <p className="mt-4 text-lg font-medium leading-7 text-amber-200">{t('home.highlights.collaboration')}</p>
         </div>
       </div>
     </section>
@@ -548,51 +600,35 @@ function DemoSection() {
 
 function PricingPreview() {
   const { t } = useTranslation();
+  // 首页沿用三卡片样式，展示餐厅、商店和 ERP 的当前演示价格。
   const plans = [
     {
-      name: t('pricingPage.tiers.starterName'),
-      price: '29',
-      desc: t('home.pricing.starterDesc'),
-      features: [
-        t('home.pricing.starterF1'),
-        t('home.pricing.starterF2'),
-        t('home.pricing.starterF3'),
-        t('home.pricing.starterF4'),
-        t('home.pricing.starterF5'),
-      ],
-      cta: t('common.startFreeTrial'),
-      highlighted: false,
-      badge: null,
-    },
-    {
-      name: t('pricingPage.tiers.proName'),
-      price: '79',
-      desc: t('home.pricing.proDesc'),
-      features: [
-        t('home.pricing.proF1'),
-        t('home.pricing.proF2'),
-        t('home.pricing.proF3'),
-        t('home.pricing.proF4'),
-        t('home.pricing.proF5'),
-        t('home.pricing.proF6'),
-      ],
-      cta: t('common.startFreeTrial'),
+      name: t('pricingPage.tiers.restaurantName'),
+      price: '49.99',
+      period: t('pricingPage.tiers.perMonth'),
+      desc: t('pricingPage.tiers.restaurantDesc'),
+      features: t('pricingPage.tiers.restaurantFeatures', { returnObjects: true }) as string[],
+      cta: t('pricingPage.tiers.viewOptions'),
       highlighted: true,
       badge: t('home.pricing.mostPopular'),
     },
     {
-      name: t('pricingPage.tiers.enterpriseName'),
-      price: 'Custom',
-      desc: t('home.pricing.enterpriseDesc'),
-      features: [
-        t('home.pricing.entF1'),
-        t('home.pricing.entF2'),
-        t('home.pricing.entF3'),
-        t('home.pricing.entF4'),
-        t('home.pricing.entF5'),
-        t('home.pricing.entF6'),
-      ],
-      cta: t('pricingPage.tiers.enterpriseCta'),
+      name: t('pricingPage.tiers.storeName'),
+      price: '41.99',
+      period: t('pricingPage.tiers.perMonth'),
+      desc: t('pricingPage.tiers.storeDesc'),
+      features: t('pricingPage.tiers.storeFeatures', { returnObjects: true }) as string[],
+      cta: t('pricingPage.tiers.viewOptions'),
+      highlighted: false,
+      badge: null,
+    },
+    {
+      name: t('pricingPage.tiers.erpName'),
+      price: '1,099',
+      period: t('pricingPage.tiers.perYear'),
+      desc: t('pricingPage.tiers.erpDesc'),
+      features: t('pricingPage.tiers.erpFeatures', { returnObjects: true }) as string[],
+      cta: t('pricingPage.tiers.viewOptions'),
       highlighted: false,
       badge: null,
     },
@@ -682,7 +718,7 @@ function PricingPreview() {
                         className="text-sm font-medium mb-2"
                         style={{ color: '#78716C' }}
                       >
-                        {t('home.pricing.perMonth')}
+                        {plan.period}
                       </span>
                     </>
                   ) : (
@@ -797,6 +833,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <BrandHighlights />
       <FeatureShowcase />
       <Industries />
       <DemoSection />

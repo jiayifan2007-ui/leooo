@@ -44,13 +44,13 @@
       "sub": "One system for restaurants, retail, and warehouses. Real-time inventory, payments, and analytics — all in one place.",
       "cta": "Explore plans",
       "demo": "Watch demo",
-      "slogans": [
-        "Over 10 years transforming the POS industry.",
-        "More than 500 businesses chose us as their option.",
-        "Faster. Smoother. Every single sale.",
-        "Tell us what you need. We improve with you."
-      ],
       "scroll": "Scroll to explore"
+    },
+    "highlights": {
+      "experience": "years transforming the POS industry.",
+      "businesses": "businesses chose us as their option.",
+      "speed": "Faster. Smoother. Every single sale.",
+      "collaboration": "Tell us what you need. We improve with you."
     },
     "stats": {
       "biz": "Businesses worldwide",
@@ -381,43 +381,42 @@
       "headline2": "Nothing more.",
       "sub": "Compare the available plans and product options."
     },
+    "commercialNotes": "Monthly plans: first 3 months free. All prices exclude IVA.",
     "tiers": {
-      "starterName": "Starter",
-      "proName": "Pro",
-      "enterpriseName": "Enterprise",
-      "perMonth": "/mo",
-      "custom": "Custom",
-      "starterDesc": "Everything a single-location business needs to go live today.",
-      "proDesc": "The full platform for growing businesses that move fast.",
-      "enterpriseDesc": "Dedicated infrastructure and SLA for large-scale operations.",
-      "mostPopular": "Most popular",
-      "starterCta": "Explore plans",
-      "proCta": "Explore plans",
-      "enterpriseCta": "View options",
-      "starterFeatures": [
-        "Up to 3 registers",
-        "Inventory tracking (500 SKUs)",
-        "Card and cash payments",
-        "Daily revenue reports",
-        "Email support"
-      ],
-      "proFeatures": [
-        "Unlimited registers",
-        "Unlimited inventory SKUs",
-        "Multi-location (up to 5 sites)",
-        "Employee time and access control",
-        "Live analytics dashboard",
-        "Priority support and onboarding call",
-        "API access"
-      ],
-      "enterpriseFeatures": [
-        "Unlimited locations",
-        "Custom integrations and API access",
-        "Dedicated account manager",
-        "Custom service arrangements",
-        "On-site training and rollout",
-        "Custom reporting"
-      ]
+      "restaurantName": "Restaurant",
+      "storeName": "Store",
+      "warehouseName": "Retail",
+      "erpName": "ERP",
+      "perMonth": "/month",
+      "perYear": "/year",
+      "erpPrice": "From €1,099",
+      "custom": "From €1,099/year",
+      "alternativePrice": "Alternative: {{price}}",
+      "restaurantDesc": "Was €600, now €550, or €49.99/month.",
+      "storeDesc": "€500 or €41.99/month.",
+      "warehouseDesc": "Was €550, or €43.99/month.",
+      "erpDesc": "ERP starting from €1,099 per year.",
+      "viewOptions": "View options",
+      "restaurantFeatures": ["Restaurant POS", "First 3 months free with monthly payment", "IVA not included"],
+      "storeFeatures": ["Store POS", "First 3 months free with monthly payment", "IVA not included"],
+      "warehouseFeatures": ["Retail POS", "First 3 months free with monthly payment", "IVA not included"],
+      "erpFeatures": ["ERP", "Annual pricing from €1,099", "IVA not included"]
+    },
+    "extras": {
+      "labelPrinter": "Drinks label printer",
+      "touchComputer": "Touchscreen computer",
+      "cashDrawer": "Cash drawer",
+      "thermalPrinter": "Thermal printer",
+      "wifiPrinter": "Wi-Fi thermal printer",
+      "customerDisplay": "Customer display",
+      "qrSmall": "Small shop — QR ordering",
+      "qrMedium": "Medium shop — QR ordering",
+      "qrLarge": "Large shop — QR ordering",
+      "waiterPhone": "Waiter phone ordering",
+      "waiterTablet": "Waiter tablet ordering",
+      "from": "Starting from this price",
+      "qrOrdering": "QR-code ordering package",
+      "perDevice": "Per device"
     },
     "comparison": {
       "start": "See the plans",

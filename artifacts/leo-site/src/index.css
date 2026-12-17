@@ -34,104 +34,79 @@
   src: url("/fonts/inter-700.ttf") format("truetype");
 }
 
-
-/* 液体层使用渐变遮罩淡出边缘，避免遮挡首屏正文。 */
+/* 装饰变量同时驱动底部立体位移和 LEO 轻微拉扯。 */
 .liquid-backdrop {
+  --pointer-x: 0px;
+  --pointer-y: 0px;
+  --leo-stretch: 1;
+  --leo-skew: 0deg;
   position: absolute;
   inset: 0;
   z-index: 1;
   overflow: hidden;
   pointer-events: none;
 }
-.liquid-filter {
-  position: absolute;
-  width: 0;
-  height: 0;
-}
-.liquid-mask {
-  position: absolute;
-  inset: -10%;
-  opacity: 0.72;
-  mask-image: radial-gradient(ellipse 78% 76% at 66% 50%, #000 34%, transparent 82%);
-}
-.liquid-field {
+.leo-watermark {
   position: absolute;
   inset: 0;
-  filter: url("#liquid-goo");
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0c0a09;
+  font-size: clamp(200px, 40vw, 480px);
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  opacity: 0.06;
+  transform: scaleX(var(--leo-stretch)) skewX(var(--leo-skew));
+  transform-origin: center;
+  transition: transform 180ms ease-out;
 }
-.liquid-blob {
+.liquid-bottom {
   position: absolute;
+  right: -8%;
+  bottom: -9%;
+  left: -8%;
+  height: 34%;
+  min-height: 190px;
+  perspective: 800px;
+  transform: translate3d(var(--pointer-x), var(--pointer-y), 0);
+  transition: transform 180ms ease-out;
+  transform-style: preserve-3d;
+}
+.liquid-ridge {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
   display: block;
-  border-radius: 50%;
-  background: radial-gradient(circle at 32% 26%, rgb(255 205 105 / 90%), rgb(180 83 9 / 76%) 64%, rgb(120 53 15 / 68%));
-  box-shadow: inset -24px -28px 60px rgb(120 53 15 / 20%);
-  will-change: transform, border-radius;
+  transform-origin: bottom center;
 }
-.liquid-blob-one {
-  width: min(42vw, 620px);
-  aspect-ratio: 1;
-  top: 4%;
-  right: 4%;
-  animation: liquid-drift-one 17s ease-in-out infinite alternate;
+.liquid-ridge-back {
+  height: 92%;
+  background: linear-gradient(155deg, rgb(255 211 126 / 48%), rgb(180 83 9 / 32%) 70%);
+  border-radius: 48% 58% 0 0 / 72% 66% 0 0;
+  box-shadow: inset 0 18px 30px rgb(255 226 168 / 20%);
+  transform: translate3d(calc(var(--pointer-x) * -0.35), 30%, -80px) rotateX(48deg);
 }
-.liquid-blob-two {
-  width: min(30vw, 440px);
-  aspect-ratio: 1;
-  top: 42%;
-  right: 24%;
-  animation: liquid-drift-two 14s ease-in-out infinite alternate;
+.liquid-ridge-middle {
+  height: 72%;
+  background: linear-gradient(165deg, rgb(255 196 78 / 70%), rgb(146 64 6 / 42%) 78%);
+  border-radius: 62% 38% 0 0 / 82% 54% 0 0;
+  box-shadow: inset 0 16px 28px rgb(255 229 173 / 24%), 0 -12px 32px rgb(120 53 15 / 8%);
+  transform: translate3d(calc(var(--pointer-x) * 0.25), 38%, -30px) rotateX(42deg);
 }
-.liquid-blob-three {
-  width: min(22vw, 320px);
-  aspect-ratio: 1;
-  top: 15%;
-  right: 34%;
-  animation: liquid-drift-three 12s ease-in-out infinite alternate;
-}
-.liquid-blob-four {
-  width: min(34vw, 500px);
-  aspect-ratio: 1;
-  right: -4%;
-  bottom: -4%;
-  animation: liquid-drift-four 19s ease-in-out infinite alternate;
-}
-.liquid-blob-five {
-  width: min(16vw, 220px);
-  aspect-ratio: 1;
-  left: 12%;
-  bottom: 5%;
-  opacity: 0.42;
-  animation: liquid-drift-five 15s ease-in-out infinite alternate;
-}
-@keyframes liquid-drift-one {
-  0% { transform: translate3d(0, -5%, 0) scale(0.9); border-radius: 46% 54% 62% 38% / 52% 38% 62% 48%; }
-  50% { transform: translate3d(-14%, 12%, 0) scale(1.08); border-radius: 60% 40% 44% 56% / 42% 58% 42% 58%; }
-  100% { transform: translate3d(8%, 20%, 0) scale(0.96); border-radius: 38% 62% 56% 44% / 62% 44% 56% 38%; }
-}
-@keyframes liquid-drift-two {
-  0% { transform: translate3d(0, 0, 0) scale(0.88); border-radius: 58% 42% 38% 62% / 45% 62% 38% 55%; }
-  100% { transform: translate3d(28%, -30%, 0) scale(1.14); border-radius: 42% 58% 60% 40% / 60% 38% 62% 40%; }
-}
-@keyframes liquid-drift-three {
-  0% { transform: translate3d(0, 0, 0) scale(1); }
-  100% { transform: translate3d(42%, 38%, 0) scale(1.3); }
-}
-@keyframes liquid-drift-four {
-  0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(1); }
-  100% { transform: translate3d(-22%, -18%, 0) rotate(24deg) scale(1.12); }
-}
-@keyframes liquid-drift-five {
-  0% { transform: translate3d(0, 0, 0) scale(0.9); }
-  100% { transform: translate3d(70%, -55%, 0) scale(1.25); }
+.liquid-ridge-front {
+  height: 54%;
+  background: linear-gradient(170deg, rgb(255 188 64 / 82%), rgb(120 53 15 / 52%));
+  border-radius: 38% 68% 0 0 / 56% 88% 0 0;
+  box-shadow: inset 0 20px 34px rgb(255 222 155 / 24%), 0 -14px 30px rgb(120 53 15 / 10%);
+  transform: translate3d(calc(var(--pointer-x) * 0.5), 44%, 30px) rotateX(34deg);
 }
 @media (max-width: 767px) {
-  .liquid-mask { opacity: 0.5; mask-image: radial-gradient(ellipse 100% 64% at 72% 46%, #000 24%, transparent 82%); }
-  .liquid-blob-one { width: 88vw; right: -28%; }
-  .liquid-blob-two { width: 68vw; right: -10%; }
-  .liquid-blob-three { width: 48vw; right: 16%; }
-  .liquid-blob-four { width: 76vw; }
-  .liquid-blob-five { width: 38vw; left: -10%; }
+  .liquid-bottom { right: -24%; left: -24%; height: 25%; }
+  .leo-watermark { font-size: 72vw; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .liquid-blob { animation: none; will-change: auto; }
+  .leo-watermark, .liquid-bottom { transition: none; }
 }

@@ -44,13 +44,13 @@
       "sub": "Um único sistema para restaurantes, retalho e armazéns. Inventário em tempo real, pagamentos e análises — tudo num só lugar.",
       "cta": "Explorar planos",
       "demo": "Ver demonstração",
-      "slogans": [
-        "Mais de 10 anos a transformar o sector de POS.",
-        "Mais de 500 comércios escolheram-nos como opção.",
-        "Mais rapidez. Mais fluidez. Em cada venda.",
-        "Diz-nos o que precisas. Melhoramos contigo."
-      ],
       "scroll": "Deslize para explorar"
+    },
+    "highlights": {
+      "experience": "anos a transformar o sector de POS.",
+      "businesses": "comércios escolheram-nos como opção.",
+      "speed": "Mais rapidez. Mais fluidez. Em cada venda.",
+      "collaboration": "Diz-nos o que precisas. Melhoramos contigo."
     },
     "stats": {
       "biz": "Empresas no mundo",
@@ -381,43 +381,42 @@
       "headline2": "Nada mais.",
       "sub": "Compare os planos e as opções de produto disponíveis."
     },
+    "commercialNotes": "Pagamento mensal: primeiros 3 meses gratuitos. Todos os preços não incluem IVA.",
     "tiers": {
-      "starterName": "Inicial",
-      "proName": "Profissional",
-      "enterpriseName": "Empresa",
+      "restaurantName": "Restaurante",
+      "storeName": "Loja",
+      "warehouseName": "Retalho",
+      "erpName": "ERP",
       "perMonth": "/mês",
-      "custom": "Personalizado",
-      "starterDesc": "Tudo o que uma empresa de uma localização precisa para avançar hoje.",
-      "proDesc": "A plataforma completa para empresas em crescimento que se movem depressa.",
-      "enterpriseDesc": "Infraestrutura dedicada e SLA para operações de grande escala.",
-      "mostPopular": "Mais popular",
-      "starterCta": "Explorar planos",
-      "proCta": "Explorar planos",
-      "enterpriseCta": "Ver opções",
-      "starterFeatures": [
-        "Até 3 terminais",
-        "Controlo de inventário (500 SKU)",
-        "Pagamentos por cartão e numerário",
-        "Relatórios diários de receitas",
-        "Suporte por e-mail"
-      ],
-      "proFeatures": [
-        "Terminais ilimitados",
-        "SKU de inventário ilimitados",
-        "Multi-localização (até 5 espaços)",
-        "Controlo de tempo e acesso de colaboradores",
-        "Painel de análises em tempo real",
-        "Suporte prioritário e chamada de onboarding",
-        "Acesso à API"
-      ],
-      "enterpriseFeatures": [
-        "Localizações ilimitadas",
-        "Integrações personalizadas e acesso à API",
-        "Gestor de conta dedicado",
-        "Condições de serviço personalizadas",
-        "Formação e implementação no local",
-        "Relatórios personalizados"
-      ]
+      "perYear": "/ano",
+      "erpPrice": "Desde €1.099",
+      "custom": "Desde €1.099/ano",
+      "alternativePrice": "Alternativa: {{price}}",
+      "restaurantDesc": "Antes €600, agora €550, ou €49,99/mês.",
+      "storeDesc": "€500 ou €41,99/mês.",
+      "warehouseDesc": "Antes €550, ou €43,99/mês.",
+      "erpDesc": "ERP a partir de €1.099 por ano.",
+      "viewOptions": "Ver opções",
+      "restaurantFeatures": ["POS para restaurante", "Primeiros 3 meses gratuitos no pagamento mensal", "IVA não incluído"],
+      "storeFeatures": ["POS para loja", "Primeiros 3 meses gratuitos no pagamento mensal", "IVA não incluído"],
+      "warehouseFeatures": ["POS para retalho", "Primeiros 3 meses gratuitos no pagamento mensal", "IVA não incluído"],
+      "erpFeatures": ["ERP", "Preço anual desde €1.099", "IVA não incluído"]
+    },
+    "extras": {
+      "labelPrinter": "Impressora de etiquetas para bebidas",
+      "touchComputer": "Computador com ecrã tátil",
+      "cashDrawer": "Gaveta de dinheiro",
+      "thermalPrinter": "Impressora térmica",
+      "wifiPrinter": "Impressora térmica Wi-Fi",
+      "customerDisplay": "Monitor para cliente",
+      "qrSmall": "Loja pequena — pedidos por QR",
+      "qrMedium": "Loja média — pedidos por QR",
+      "qrLarge": "Loja grande — pedidos por QR",
+      "waiterPhone": "Pedidos do empregado por telemóvel",
+      "waiterTablet": "Pedidos do empregado por tablet",
+      "from": "A partir deste preço",
+      "qrOrdering": "Pacote de pedidos por código QR",
+      "perDevice": "Por dispositivo"
     },
     "comparison": {
       "start": "Ver os planos",

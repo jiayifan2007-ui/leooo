@@ -12,43 +12,61 @@ import {
   Zap,
 } from 'lucide-react';
 
-type TierId = 'starter' | 'pro' | 'enterprise';
+// 方案和产品共用同一组标识，避免价格与产品错配。
+type TierId = 'restaurant' | 'store' | 'warehouse' | 'erp';
 type ProductId = 'restaurant' | 'store' | 'warehouse' | 'erp' | 'loyalty';
-type HardwareId = 'terminal' | 'tablet' | 'printer' | 'scanner' | 'display';
+// 配件标识覆盖硬件、扫码点餐方案及服务员点餐设备。
+type HardwareId = 'labelPrinter' | 'touchComputer' | 'cashDrawer' | 'thermalPrinter' | 'wifiPrinter' | 'customerDisplay' | 'qrSmall' | 'qrMedium' | 'qrLarge' | 'waiterPhone' | 'waiterTablet';
 
+// 按业主确认的产品价格生成方案，保留原有卡片结构。
 function buildTiers(t: TFunction) {
   return [
     {
-      id: 'starter' as TierId,
-      name: t('pricingPage.tiers.starterName'),
-      price: '€29',
-      monthlyPrice: 29,
+      id: 'restaurant' as TierId,
+      name: t('pricingPage.tiers.restaurantName'),
+      price: '€49.99',
+      previousPrice: '€600 → €550',
+      monthlyPrice: 49.99,
       period: t('pricingPage.tiers.perMonth'),
-      desc: t('pricingPage.tiers.starterDesc'),
-      features: t('pricingPage.tiers.starterFeatures', { returnObjects: true }) as unknown as string[],
-      cta: t('pricingPage.tiers.starterCta'),
-      headerTone: 'light',
-    },
-    {
-      id: 'pro' as TierId,
-      name: t('pricingPage.tiers.proName'),
-      price: '€79',
-      monthlyPrice: 79,
-      period: t('pricingPage.tiers.perMonth'),
-      desc: t('pricingPage.tiers.proDesc'),
-      features: t('pricingPage.tiers.proFeatures', { returnObjects: true }) as unknown as string[],
-      cta: t('pricingPage.tiers.proCta'),
+      desc: t('pricingPage.tiers.restaurantDesc'),
+      features: t('pricingPage.tiers.restaurantFeatures', { returnObjects: true }) as unknown as string[],
+      cta: t('pricingPage.tiers.viewOptions'),
       headerTone: 'amber',
     },
     {
-      id: 'enterprise' as TierId,
-      name: t('pricingPage.tiers.enterpriseName'),
-      price: t('pricingPage.tiers.custom'),
+      id: 'store' as TierId,
+      name: t('pricingPage.tiers.storeName'),
+      price: '€41.99',
+      previousPrice: '€500',
+      monthlyPrice: 41.99,
+      period: t('pricingPage.tiers.perMonth'),
+      desc: t('pricingPage.tiers.storeDesc'),
+      features: t('pricingPage.tiers.storeFeatures', { returnObjects: true }) as unknown as string[],
+      cta: t('pricingPage.tiers.viewOptions'),
+      headerTone: 'light',
+    },
+    {
+      id: 'warehouse' as TierId,
+      name: t('pricingPage.tiers.warehouseName'),
+      price: '€43.99',
+      previousPrice: '€550',
+      monthlyPrice: 43.99,
+      period: t('pricingPage.tiers.perMonth'),
+      desc: t('pricingPage.tiers.warehouseDesc'),
+      features: t('pricingPage.tiers.warehouseFeatures', { returnObjects: true }) as unknown as string[],
+      cta: t('pricingPage.tiers.viewOptions'),
+      headerTone: 'light',
+    },
+    {
+      id: 'erp' as TierId,
+      name: t('pricingPage.tiers.erpName'),
+      price: t('pricingPage.tiers.erpPrice'),
+      previousPrice: undefined,
       monthlyPrice: null,
-      period: '',
-      desc: t('pricingPage.tiers.enterpriseDesc'),
-      features: t('pricingPage.tiers.enterpriseFeatures', { returnObjects: true }) as unknown as string[],
-      cta: t('pricingPage.tiers.enterpriseCta'),
+      period: t('pricingPage.tiers.perYear'),
+      desc: t('pricingPage.tiers.erpDesc'),
+      features: t('pricingPage.tiers.erpFeatures', { returnObjects: true }) as unknown as string[],
+      cta: t('pricingPage.tiers.viewOptions'),
       headerTone: 'dark',
     },
   ];
@@ -61,71 +79,53 @@ function buildProducts(t: TFunction) {
       name: t('pricingPage.comparison.products.restaurant.name'),
       desc: t('pricingPage.comparison.products.restaurant.desc'),
       details: t('pricingPage.comparison.products.restaurant.details', { returnObjects: true }) as unknown as string[],
-      plans: ['starter', 'pro', 'enterprise'] as TierId[],
+      plans: ['restaurant'] as TierId[],
     },
     {
       id: 'store' as ProductId,
       name: t('pricingPage.comparison.products.store.name'),
       desc: t('pricingPage.comparison.products.store.desc'),
       details: t('pricingPage.comparison.products.store.details', { returnObjects: true }) as unknown as string[],
-      plans: ['starter', 'pro', 'enterprise'] as TierId[],
+      plans: ['store'] as TierId[],
     },
     {
       id: 'warehouse' as ProductId,
       name: t('pricingPage.comparison.products.warehouse.name'),
       desc: t('pricingPage.comparison.products.warehouse.desc'),
       details: t('pricingPage.comparison.products.warehouse.details', { returnObjects: true }) as unknown as string[],
-      plans: ['pro', 'enterprise'] as TierId[],
+      plans: ['warehouse'] as TierId[],
     },
     {
       id: 'erp' as ProductId,
       name: t('pricingPage.comparison.products.erp.name'),
       desc: t('pricingPage.comparison.products.erp.desc'),
       details: t('pricingPage.comparison.products.erp.details', { returnObjects: true }) as unknown as string[],
-      plans: ['enterprise'] as TierId[],
+      plans: ['erp'] as TierId[],
     },
     {
       id: 'loyalty' as ProductId,
       name: t('pricingPage.comparison.products.loyalty.name'),
       desc: t('pricingPage.comparison.products.loyalty.desc'),
       details: t('pricingPage.comparison.products.loyalty.details', { returnObjects: true }) as unknown as string[],
-      plans: ['pro', 'enterprise'] as TierId[],
+      plans: ['restaurant', 'store', 'warehouse', 'erp'] as TierId[],
     },
   ];
 }
 
+// 配件价格均为演示价格，原价仅用于需要展示折扣的项目。
 function buildHardware(t: TFunction) {
   return [
-    {
-      id: 'terminal' as HardwareId,
-      name: t('pricingPage.hardware.terminal.name'),
-      desc: t('pricingPage.hardware.terminal.desc'),
-      price: 399,
-    },
-    {
-      id: 'tablet' as HardwareId,
-      name: t('pricingPage.hardware.tablet.name'),
-      desc: t('pricingPage.hardware.tablet.desc'),
-      price: 249,
-    },
-    {
-      id: 'printer' as HardwareId,
-      name: t('pricingPage.hardware.printer.name'),
-      desc: t('pricingPage.hardware.printer.desc'),
-      price: 189,
-    },
-    {
-      id: 'scanner' as HardwareId,
-      name: t('pricingPage.hardware.scanner.name'),
-      desc: t('pricingPage.hardware.scanner.desc'),
-      price: 129,
-    },
-    {
-      id: 'display' as HardwareId,
-      name: t('pricingPage.hardware.display.name'),
-      desc: t('pricingPage.hardware.display.desc'),
-      price: 149,
-    },
+    { id: 'labelPrinter' as HardwareId, name: t('pricingPage.extras.labelPrinter'), desc: '', price: 180 },
+    { id: 'touchComputer' as HardwareId, name: t('pricingPage.extras.touchComputer'), desc: t('pricingPage.extras.from'), price: 650 },
+    { id: 'cashDrawer' as HardwareId, name: t('pricingPage.extras.cashDrawer'), desc: '', price: 70 },
+    { id: 'thermalPrinter' as HardwareId, name: t('pricingPage.extras.thermalPrinter'), desc: '', price: 120 },
+    { id: 'wifiPrinter' as HardwareId, name: t('pricingPage.extras.wifiPrinter'), desc: '', price: 160 },
+    { id: 'customerDisplay' as HardwareId, name: t('pricingPage.extras.customerDisplay'), desc: t('pricingPage.extras.from'), price: 120 },
+    { id: 'qrSmall' as HardwareId, name: t('pricingPage.extras.qrSmall'), desc: t('pricingPage.extras.qrOrdering'), price: 300, previousPrice: 500 },
+    { id: 'qrMedium' as HardwareId, name: t('pricingPage.extras.qrMedium'), desc: t('pricingPage.extras.qrOrdering'), price: 400, previousPrice: 600 },
+    { id: 'qrLarge' as HardwareId, name: t('pricingPage.extras.qrLarge'), desc: t('pricingPage.extras.qrOrdering'), price: 600, previousPrice: 900 },
+    { id: 'waiterPhone' as HardwareId, name: t('pricingPage.extras.waiterPhone'), desc: t('pricingPage.extras.perDevice'), price: 150 },
+    { id: 'waiterTablet' as HardwareId, name: t('pricingPage.extras.waiterTablet'), desc: t('pricingPage.extras.perDevice'), price: 160 },
   ];
 }
 
@@ -134,15 +134,16 @@ export default function PricingPage() {
   const tiers = buildTiers(t);
   const products = buildProducts(t);
   const hardware = buildHardware(t);
-  const [selectedTier, setSelectedTier] = useState<TierId>('pro');
+  const [selectedTier, setSelectedTier] = useState<TierId>('restaurant');
   const [selectedHardware, setSelectedHardware] = useState<HardwareId[]>([]);
   const [expandedProduct, setExpandedProduct] = useState<ProductId | null>('restaurant');
-  const selectedTierData = tiers.find((tier) => tier.id === selectedTier) ?? tiers[1];
+  const selectedTierData = tiers.find((tier) => tier.id === selectedTier) ?? tiers[0];
   const selectedHardwareData = hardware.filter((item) => selectedHardware.includes(item.id));
   const hardwareTotal = selectedHardwareData.reduce((total, item) => total + item.price, 0);
+  // 月付方案首三个月仅计配件演示金额，ERP 年费不参与月付估算。
   const firstMonthTotal = selectedTierData.monthlyPrice === null
     ? null
-    : selectedTierData.monthlyPrice + hardwareTotal;
+    : hardwareTotal;
   const formatEuro = (amount: number) => `€${amount.toLocaleString('en-US')}`;
 
   const toggleHardware = (id: HardwareId) => {
@@ -178,6 +179,10 @@ export default function PricingPage() {
           {/* 明确价格仅用于展示，避免构成购买要约。 */}
           <p className="mt-4 max-w-2xl text-sm font-semibold leading-relaxed" style={{ color: '#F59E0B' }}>
             {t('pricingPage.demonstrationNotice')}
+          </p>
+          {/* 月付优惠及 IVA 说明在价格区顶部明确展示。 */}
+          <p className="mt-2 max-w-2xl text-sm font-semibold leading-relaxed" style={{ color: '#FCD34D' }}>
+            {t('pricingPage.commercialNotes')}
           </p>
           <button
             type="button"
@@ -243,6 +248,12 @@ export default function PricingPage() {
                             </span>
                           )}
                           <span className="block text-2xl font-black tracking-[-0.03em]">{tier.name}</span>
+                          {/* 原价与现价并列显示，但不改变现有卡片版式。 */}
+                          {tier.previousPrice && (
+                            <span className="mt-3 block text-sm font-semibold opacity-70">
+                              {t('pricingPage.tiers.alternativePrice', { price: tier.previousPrice })}
+                            </span>
+                          )}
                           <span className="mt-4 block text-4xl font-black tracking-[-0.05em]">
                             {tier.price}
                             {tier.period && <small className="ml-1 text-sm font-bold opacity-70">{tier.period}</small>}
@@ -290,9 +301,7 @@ export default function PricingPage() {
                               {included ? (
                                 <span className="inline-flex items-center gap-1.5 text-sm font-bold text-stone-950">
                                   <Check size={16} className="text-amber-600" />
-                                  {tier.id === 'enterprise' && product.id === 'erp'
-                                    ? t('pricingPage.comparison.custom')
-                                    : t('pricingPage.comparison.included')}
+                                  {t('pricingPage.comparison.included')}
                                 </span>
                               ) : (
                                 <span className="inline-flex items-center gap-1.5 text-sm text-stone-400">
@@ -306,7 +315,8 @@ export default function PricingPage() {
                       </tr>
                       {expanded && (
                         <tr key={`${product.id}-details`} className="border-t border-stone-200 bg-white">
-                          <td colSpan={4} className="px-8 py-6">
+                          {/* 详情列数随产品方案数量自适应。 */}
+                          <td colSpan={tiers.length + 1} className="px-8 py-6">
                             <div className="grid gap-5 md:grid-cols-[0.7fr_1.3fr] md:items-start">
                               <div>
                                 <p className="text-xs font-bold uppercase tracking-[0.16em] text-amber-700">
@@ -365,7 +375,15 @@ export default function PricingPage() {
                           <p className="font-bold text-stone-950">{item.name}</p>
                           <p className="mt-1 text-sm text-stone-500">{item.desc}</p>
                         </td>
-                        <td className="p-4 font-black text-stone-950">{formatEuro(item.price)}</td>
+                        <td className="p-4 font-black text-stone-950">
+                          {/* 折扣配件保留原价删除线，当前价格沿用原有样式。 */}
+                          {item.previousPrice && (
+                            <span className="mr-2 text-sm font-medium text-stone-400 line-through">
+                              {formatEuro(item.previousPrice)}
+                            </span>
+                          )}
+                          {formatEuro(item.price)}
+                        </td>
                         <td className="p-4 text-sm text-stone-500">{t('pricingPage.comparison.oneTime')}</td>
                         <td className="p-4 text-right">
                           <button
